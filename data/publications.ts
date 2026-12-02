@@ -158,7 +158,6 @@ export const publications: PublicationNode[] = [
       {
         kind: "featured",
         id: "agenticasr",
-        submission: "AAAI 2027",
         venue: "arXiv",
         year: "2026",
         title: "AgenticASR: Refining Speech Recognition in Real-World Scenarios via an Agentic Approach",
