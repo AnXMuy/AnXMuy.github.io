@@ -51,6 +51,7 @@ export const competitionGroups = [
   {
     title: "AI & Programming",
     items: [
+      { date: "2026.07", title: "Grand Prize", detail: "Speech OPC Innovation & Entrepreneurship Competition · 2026 Jinji Lake Innovation and Entrepreneurship Competition, OPC Special Track" },
       { date: "2025", title: "Second Prize", detail: "National Laser Radar Conference Point Cloud Intelligent Analysis Competition" },
       { date: "2025", title: "Silver Medal", detail: "ICPC Shaanxi Provincial Programming Contest" },
       { date: "2024", title: "Third Prize", detail: "China Mobile AI+ University Innovation Program, AI Track" },
