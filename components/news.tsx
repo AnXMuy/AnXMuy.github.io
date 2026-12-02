@@ -6,6 +6,13 @@ export function News() {
   return (
     <div className="profile-news-list">
       <article className="profile-news-item">
+        <time dateTime="2026-12-01">2026.12.01</time>
+        <Localized
+          en={<p><strong>OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation</strong> has been accepted to <strong>AAAI 2027</strong>.</p>}
+          zh={<p><strong>OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation</strong> 被 <strong>AAAI 2027</strong> 接收。</p>}
+        />
+      </article>
+      <article className="profile-news-item">
         <time dateTime="2026-10-16">2026.10.16</time>
         <Localized
           en={<p>I was awarded the <strong>National Scholarship</strong> for the second time.</p>}

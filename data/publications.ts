@@ -100,6 +100,19 @@ export const publications: PublicationNode[] = [
       },
       {
         kind: "standard",
+        id: "ovearth-bench",
+        venue: "AAAI",
+        year: "2027",
+        title: "OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation",
+        href: "https://arxiv.org/abs/2607.27278",
+        authors: "Kaiyu Li, Zepeng Xin, Zixuan Jiang, Jing Fu, Lanxuan Xue, Lingyu Zhang, Xiangyong Cao",
+        resources: [
+          { label: "Paper", href: "https://arxiv.org/abs/2607.27278" },
+          { label: "Project", href: "https://earth-insights.github.io/OVEarth-bench" },
+        ],
+      },
+      {
+        kind: "standard",
         id: "ntire-2026",
         venue: "CVPRW",
         year: "2026",
@@ -108,19 +121,6 @@ export const publications: PublicationNode[] = [
         href: "https://arxiv.org/abs/2604.11998",
         authors:
           "Xingyu Qiu, Yuqian Fu, Jiawei Geng, Bin Ren, ..., Kaiyu Li, Bowen Fu, Zixuan Jiang, Ke Li, Hui Qiao, Xiangyong Cao, ...",
-      },
-      {
-        kind: "standard",
-        id: "ovearth-bench",
-        venue: "arXiv",
-        year: "2026",
-        title: "OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation",
-        href: "https://arxiv.org/abs/2607.27278",
-        authors: "Kaiyu Li, Zepeng Xin, Zixuan Jiang, Jing Fu, Lanxuan Xue, Lingyu Zhang, Xiangyong Cao",
-        resources: [
-          { label: "Paper", href: "https://arxiv.org/abs/2607.27278" },
-          { label: "Project", href: "https://earth-insights.github.io/OVEarth-bench" },
-        ],
       },
       {
         kind: "standard",
