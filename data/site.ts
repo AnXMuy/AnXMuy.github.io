@@ -8,8 +8,8 @@ export const site = {
   location: "Xi'an, China",
   institution: "Xi'an Jiaotong University",
   avatar: "/images/prof_pic.png",
-  cv: "/images/CV.pdf",
-  cvChinese: "/images/CV-zh.pdf",
+  cv: "/cv/en/",
+  cvChinese: "/cv/zh/",
   links: {
     github: "https://github.com/AnXMuy",
     scholar: "https://scholar.google.com/citations?user=q38x_T8AAAAJ",

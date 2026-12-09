@@ -81,7 +81,7 @@ export const translations: Record<string, string> = {
   "Shanghai Innovation Institute · Shanghai Jiao Tong University": "上海创智学院 · 上海交通大学",
   "National Scholarship": "国家奖学金",
   "Outstanding Student": "优秀学生",
-  "Shuiyou First-Class Scholarship": "Shuiyou 一等奖学金",
+  "Shuiyou First-Class Scholarship": "税友一等奖学金",
   "Top 4 in the university": "全校前 4 名",
   "Third-Class Scholarship": "三等奖学金",
   "AI & Programming": "人工智能与程序设计",
