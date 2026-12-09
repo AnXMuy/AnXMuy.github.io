@@ -1,29 +1,34 @@
 "use client";
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import { translations } from "@/data/translations";
 
 export type Language = "en" | "zh";
 const LanguageContext = createContext({ language: "en" as Language, setLanguage: (_language: Language) => { void _language; } });
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
+  const pathname = usePathname();
+  const router = useRouter();
   const [language, updateLanguage] = useState<Language>("en");
   const setLanguage = (value: Language) => {
     updateLanguage(value);
     document.documentElement.lang = value === "zh" ? "zh-CN" : "en";
     try { localStorage.setItem("homepage-language", value); } catch {}
+    if (/^\/cv\/(en|zh)\/?$/.test(pathname)) router.push(`/cv/${value}/`);
   };
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       let saved: string | null = null;
       try { saved = localStorage.getItem("homepage-language"); } catch {}
-      const value = saved === "zh" || saved === "en" ? saved : "en";
+      const cvLanguage = pathname.match(/^\/cv\/(en|zh)\/?$/)?.[1];
+      const value = cvLanguage === "zh" || cvLanguage === "en" ? cvLanguage : saved === "zh" || saved === "en" ? saved : "en";
       updateLanguage(value);
       document.documentElement.lang = value === "zh" ? "zh-CN" : "en";
     });
     return () => cancelAnimationFrame(frame);
-  }, []);
+  }, [pathname]);
 
   return <LanguageContext.Provider value={{ language, setLanguage }}>{children}</LanguageContext.Provider>;
 }
