@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, Source_Sans_3, Noto_Sans_SC } from "next/font/google";
+import localFont from "next/font/local";
+import { IBM_Plex_Mono, Noto_Sans_SC } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { LanguageProvider } from "@/components/language-provider";
 import { FooterVisual } from "@/components/footer-visual";
@@ -11,7 +12,7 @@ import "./experience.css";
 import "./editorial.css";
 
 const chinese = Noto_Sans_SC({ weight: ["400", "500", "600"], preload: false, variable: "--font-cjk", display: "swap" });
-const body = Source_Sans_3({ subsets: ["latin"], variable: "--font-body", display: "swap" });
+const body = localFont({ src: "./fonts/SourceSans3-Variable.ttf", weight: "200 900", variable: "--font-body", display: "swap" });
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
