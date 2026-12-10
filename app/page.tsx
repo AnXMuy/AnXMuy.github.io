@@ -20,8 +20,8 @@ export default function Home() {
                 zh={<>我是<strong>蒋梓轩（Zixuan Jiang / Andrew）</strong>，西安交通大学人工智能专业本科生。我的研究兴趣是<strong>音频、视觉与多模态智能</strong>，目前主要关注语音交互与全双工模型。</>}
               /></p>
               <p><Localized
-                en={<>Since November 2026, I have been a research intern at <strong>Huawei Noah’s Ark Lab</strong>, mentored by 谢之非. Previously, I worked with <a href="https://chenxie95.github.io/">Xie Chen</a> at Shanghai Innovation Institute and SJTU&apos;s X-LANCE Lab on speech recognition, generation, and editing, and with Xiangyong Cao at XJTU on remote sensing image understanding.</>}
-                zh={<>自 2026 年 11 月起，我在<strong>华为诺亚方舟研究院</strong>实习，mentor 为谢之非。此前，我在上海创智学院与上海交通大学 X-LANCE 实验室跟随<a href="https://chenxie95.github.io/">陈谐老师</a>开展语音识别、生成与编辑研究，也曾在西安交通大学跟随曹向勇老师研究遥感图像理解。</>}
+                en={<>Since November 2026, I have been a research intern at <strong>Huawei Noah’s Ark Lab</strong>, mentored by Zhifei Xie. Previously, I worked with <a href="https://chenxie95.github.io/">Xie Chen</a> at Shanghai Innovation Institute and SJTU&apos;s X-LANCE Lab on speech recognition, generation, and editing, and with Xiangyong Cao at XJTU on remote sensing image understanding.</>}
+                zh={<>自 2026 年 11 月起，我在<strong>华为诺亚方舟研究院</strong>实习，指导者为谢之非。此前，我在上海创智学院与上海交通大学 X-LANCE 实验室跟随<a href="https://chenxie95.github.io/">陈谐老师</a>开展语音识别、生成与编辑研究，也曾在西安交通大学跟随曹向勇老师研究遥感图像理解。</>}
               /></p>
               <p><Localized
                 en={<>I will join the Computer Science PhD program at <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a> and <a href="https://cs.sjtu.edu.cn/">Shanghai Jiao Tong University</a> in <strong>September 2027</strong>, advised by <a href="https://chenxie95.github.io/">Xie Chen</a>. I entered XJTU through the Young Gifted Program in 2021 and joined its Artificial Intelligence Experimental Class in 2023.</>}

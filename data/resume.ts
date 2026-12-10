@@ -26,7 +26,7 @@ export const internships = [
     date: "2026.11 - Present",
     title: "Huawei Noah’s Ark Lab",
     detail: "Research Intern",
-    meta: "Mentor: 谢之非",
+    meta: "Mentor: Zhifei Xie",
     focus: "Speech interaction and full-duplex models",
   },
   {

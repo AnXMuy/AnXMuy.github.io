@@ -2,7 +2,7 @@ export const translations: Record<string, string> = {
   "Experiences": "科研与实习经历",
   "Huawei Noah’s Ark Lab": "华为诺亚方舟研究院",
   "Research Intern": "研究实习生",
-  "Mentor: 谢之非": "导师：谢之非",
+  "Mentor: Zhifei Xie": "指导者：谢之非",
   "Speech interaction and full-duplex models": "语音交互与全双工模型",
   "Research: Audio-Visual Intelligence": "研究方向：音视频多模态智能",
 
