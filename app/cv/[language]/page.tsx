@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { site } from "@/data/site";
 import { education, internships, honors, competitionGroups } from "@/data/resume";
@@ -27,8 +28,9 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
       </div>
       <article className="cv-paper">
         <header className="cv-heading">
+          <Image className="cv-portrait" src={site.avatar} alt={zh ? "蒋梓轩" : site.name} width={1024} height={1280} priority />
           <h1>{zh ? "蒋梓轩" : site.name} <span>{zh ? "Zixuan Jiang (Andrew)" : `(${site.preferredName})`}</span></h1>
-          <p className="cv-focus">{zh ? "音视频多模态智能 · 人机交互与协作" : "Audio-visual multimodal intelligence · Human–AI interaction"}</p>
+          <p className="cv-focus">Audio, Visual, Multimodal Intelligence</p>
           <div className="cv-contact">
             <a href={`mailto:${site.email}`}>Gmail</a>
             <a href="https://anxmuy.github.io/">Homepage</a>
@@ -40,19 +42,19 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
           <h2>{zh ? "教育经历" : "Education"}</h2>
           {education.map((item) => <div className="cv-entry" key={item.title}>
             <div className="cv-entry-head"><strong>{tr(item.title)} <span className="cv-tag">{tr(item.tag)}</span></strong><span>{tr(item.date)}</span></div>
-            <p>{tr(item.detail)}</p>{"meta" in item && <p>{tr(item.meta)}</p>}
-            {item.tag === "Bachelor" && <p>{zh ? "前六学期平均成绩 94.78/100，专业排名 5/66；CET-6 575。" : "Average 94.78/100 over six semesters; class rank 5/66; CET-6 575."}</p>}
+            <p>{tr(item.detail)}</p>{"meta" in item && <p>{tr(item.meta)}</p>}{"focus" in item && <p>{tr(item.focus)}</p>}
+            {item.tag === "Bachelor" && <p>{zh ? "GPA 94.78/100，专业排名 5/66；CET-6 575。" : "GPA 94.78/100; class rank 5/66; CET-6 575."}</p>}
             {item.tag === "Preparatory" && <p>{zh ? "专业排名 17/234（前 8%）。" : "Class rank 17/234 (top 8%)."}</p>}
           </div>)}
         </section>
         <section className="cv-section">
-          <h2>{zh ? "科研经历" : "Research Experience"}</h2>
+          <h2>{zh ? "科研与实习经历" : "Research & Internship Experience"}</h2>
           {internships.map((item) => <div className="cv-entry" key={item.title}>
             <div className="cv-entry-head"><strong>{tr(item.title)}</strong><span>{tr(item.date)}</span></div>
             <p>{tr(item.detail)} · {tr(item.meta)}</p><p>{tr(item.focus)}</p>
             <p className="cv-research-detail">{item.detail === "X-LANCE Lab"
               ? (zh ? "AgenticASR 共同第一作者，研究保留最终意图的语音识别及评测；参与交互式语音识别、AuK 音频生成与编辑研究。" : "Co-first author of AgenticASR, studying intent-preserving speech recognition and evaluation; contributed to interactive ASR and AuK audio generation and editing.")
-              : (zh ? "DescribeEarth 共同第一作者，研究遥感图像细粒度描述；参与开放词汇感知、遥感分割与评测基准研究。" : "Co-first author of DescribeEarth on fine-grained remote-sensing image captioning; contributed to open-vocabulary perception, segmentation, and benchmarks.")}</p>
+              : item.detail === "School of Computer Science" ? (zh ? "DescribeEarth 共同第一作者，研究遥感图像细粒度描述；参与开放词汇感知、遥感分割与评测基准研究。" : "Co-first author of DescribeEarth on fine-grained remote-sensing image captioning; contributed to open-vocabulary perception, segmentation, and benchmarks.") : null}</p>
           </div>)}
         </section>
         <section className="cv-section">
@@ -60,15 +62,11 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
           <div className="cv-entry"><div className="cv-entry-head"><strong>MotionPilotX</strong><span>2025.09 – 2026.06</span></div>
             <p>{zh ? "项目负责人。主持开发基于 YOLOv11 的实时目标检测与运动姿态回归系统，部署于 Orange Pi RK3588，用于无人机端侧感知与控制；获西安交通大学腾飞杯创业赛道铜奖。" : "Project leader. Led a YOLOv11-based detection and motion-pose regression system on Orange Pi RK3588 for UAV perception and control; Bronze Prize, XJTU Tengfei Cup entrepreneurship track."}</p>
           </div>
-          <p>{zh ? "学生工作：钱学森书院学生会科学家精神话剧团团长（2025）；钱学森书院 AI 学组成员，参与 DeepSeek 青年交流分享会。" : "Leadership: Head of the Qian Xuesen Honors College Scientist Spirit Drama Troupe (2025); AI Study Group member and speaker at the DeepSeek Youth Exchange Event."}</p>
+          <p>{zh ? "学生工作：钱学森书院学生会科学家精神话剧团团长（2025）、音乐总监（2023–2024）；钱学森书院 AI 学组成员，参与 DeepSeek 青年交流分享会。" : "Leadership: Head of the Qian Xuesen Honors College Scientist Spirit Drama Troupe (2025) and Music Director (2023–2024); AI Study Group member and speaker at the DeepSeek Youth Exchange Event."}</p>
         </section>
         <section className="cv-section">
           <h2>{zh ? "荣誉与奖项" : "Honors & Awards"}</h2>
           <ul className="cv-awards">{honors.map((item) => <li key={`${item.date}-${item.title}`}><span>{tr(item.title)}{"detail" in item && item.detail ? ` · ${tr(item.detail)}` : ""}</span><span>{item.date}</span></li>)}</ul>
-        </section>
-        <section className="cv-section">
-          <h2>{zh ? "竞赛获奖" : "Competitions"}</h2>
-          <ul className="cv-awards">{competitionGroups.flatMap((group) => [...group.items] as { date: string; title: string; detail: string }[]).map((item) => <li key={`${item.date}-${item.detail}`}><span>{tr(item.detail)} · {tr(item.title)}</span><span>{item.date}</span></li>)}</ul>
         </section>
         <section className="cv-section cv-papers-section">
           <h2>{zh ? "学术论文" : "Publications"}</h2>
@@ -78,6 +76,10 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
             <p>{paper.authors.split("Zixuan Jiang").map((part, index) => <span key={index}>{index > 0 && <strong>Zixuan Jiang</strong>}{part}</span>)}</p>
             <p><strong>{paper.venue}</strong> · {paper.year}{"venueNote" in paper && paper.venueNote ? ` · ${paper.venueNote}` : ""}{paper.submission ? ` · ${zh ? "投稿至" : "Submitted to"} ${paper.submission}` : ""}</p>
           </li>)}</ol>
+        </section>
+        <section className="cv-section">
+          <h2>{zh ? "竞赛获奖" : "Competitions"}</h2>
+          <ul className="cv-awards">{competitionGroups.flatMap((group) => [...group.items] as { date: string; title: string; detail: string }[]).map((item) => <li key={`${item.date}-${item.detail}`}><span>{tr(item.detail)} · {tr(item.title)}</span><span>{item.date}</span></li>)}</ul>
         </section>
       </article>
     </main>

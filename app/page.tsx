@@ -15,31 +15,20 @@ export default function Home() {
         <div className="home-sections">
           <ContentSection index="01" title="About Me" id="about">
             <div className="about-copy">
-              <p>
-                <Localized
-                  en={<>I am <strong>Zixuan Jiang (Andrew)</strong>, an undergraduate student in Artificial Intelligence at <a href="https://www.xjtu.edu.cn/" target="_blank" rel="noreferrer">Xi&apos;an Jiaotong University</a>. I am a member of the Young Gifted Program (2021 cohort) and the Artificial Intelligence Experimental Class (2023 cohort).</>}
-                  zh={<>我是<strong>蒋梓轩（Zixuan Jiang / Andrew）</strong>，目前是<a href="https://www.xjtu.edu.cn/" target="_blank" rel="noreferrer">西安交通大学</a>人工智能专业本科生。我是西安交大少年班 2021 级、人工智能试验班 2023 级成员。</>}
-                />
-              </p>
-              <p>
-                <Localized
-                  en={<>I have been admitted to the Computer Science PhD program at <a href="https://www.sii.edu.cn/" target="_blank" rel="noreferrer">Shanghai Innovation Institute</a> and the <a href="https://cs.sjtu.edu.cn/" target="_blank" rel="noreferrer">School of Computer Science, Shanghai Jiao Tong University</a>. I will begin my doctoral studies in <strong>September 2027</strong> under the supervision of <a href="https://chenxie95.github.io/" target="_blank" rel="noreferrer">Xie Chen</a>, and I am currently working with the X-LANCE Lab.</>}
-                  zh={<>我已获<a href="https://www.sii.edu.cn/" target="_blank" rel="noreferrer">上海创智学院</a>与<a href="https://cs.sjtu.edu.cn/" target="_blank" rel="noreferrer">上海交通大学计算机学院</a>计算机科学博士项目录取，将于 <strong>2027 年 9 月</strong>入学，导师为<a href="https://chenxie95.github.io/" target="_blank" rel="noreferrer">陈谐老师</a>。目前我在 X-LANCE 实验室开展研究。</>}
-                />
-              </p>
-              <p>
-                <Localized
-                  en={<>My research centers on <strong>Audio-Visual Multimodal Intelligence</strong>: how audio-visual systems understand and represent the world, and how they interact and collaborate with people.</>}
-                  zh={<>我的研究主线是<strong>音视频多模态智能（Audio-Visual Multimodal Intelligence）</strong>，关注音视频系统如何理解并表征世界，以及如何与人交互、协作。</>}
-                />
-              </p>
-              <p className="collaboration-note">
-                <Localized
-                  en={<>I am always glad to hear about research collaborations or internships in audio-visual multimodal intelligence. Feel free to <a href={`mailto:${site.email}`}>send me an email</a>.</>}
-                  zh={<>如果有音视频多模态智能方向的科研合作或实习机会，欢迎<a href={`mailto:${site.email}`}>发邮件联系我</a>。</>}
-                />
-              </p>
-              <p className="personal-interests"><Localized en="Outside of research, I enjoy music and playing the piano." zh="科研之外，我喜欢音乐，也喜欢弹钢琴。" /></p>
+              <p><Localized
+                en={<>I am <strong>Zixuan Jiang (Andrew)</strong>, an undergraduate studying Artificial Intelligence at <a href="https://www.xjtu.edu.cn/">Xi&apos;an Jiaotong University</a>. My research interests span <strong>audio, visual, and multimodal intelligence</strong>, with a current focus on speech interaction and full-duplex models.</>}
+                zh={<>我是<strong>蒋梓轩（Zixuan Jiang / Andrew）</strong>，西安交通大学人工智能专业本科生。我的研究兴趣是<strong>音频、视觉与多模态智能</strong>，目前主要关注语音交互与全双工模型。</>}
+              /></p>
+              <p><Localized
+                en={<>Since November 2026, I have been a research intern at <strong>Huawei Noah’s Ark Lab</strong>, mentored by 谢之非. Previously, I worked with <a href="https://chenxie95.github.io/">Xie Chen</a> at Shanghai Innovation Institute and SJTU&apos;s X-LANCE Lab on speech recognition, generation, and editing, and with Xiangyong Cao at XJTU on remote sensing image understanding.</>}
+                zh={<>自 2026 年 11 月起，我在<strong>华为诺亚方舟研究院</strong>实习，mentor 为谢之非。此前，我在上海创智学院与上海交通大学 X-LANCE 实验室跟随<a href="https://chenxie95.github.io/">陈谐老师</a>开展语音识别、生成与编辑研究，也曾在西安交通大学跟随曹向勇老师研究遥感图像理解。</>}
+              /></p>
+              <p><Localized
+                en={<>I will join the Computer Science PhD program at <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a> and <a href="https://cs.sjtu.edu.cn/">Shanghai Jiao Tong University</a> in <strong>September 2027</strong>, advised by <a href="https://chenxie95.github.io/">Xie Chen</a>. I entered XJTU through the Young Gifted Program in 2021 and joined its Artificial Intelligence Experimental Class in 2023.</>}
+                zh={<>我将于 <strong>2027 年 9 月</strong>进入<a href="https://www.sii.edu.cn/">上海创智学院</a>与<a href="https://cs.sjtu.edu.cn/">上海交通大学计算机学院</a>攻读计算机科学博士，导师为<a href="https://chenxie95.github.io/">陈谐老师</a>。我于 2021 年进入西安交大少年班，2023 年进入人工智能试验班。</>}
+              /></p>
+              <p className="collaboration-note"><Localized en={<>For research collaborations in audio, vision, or multimodal learning, please <a href={`mailto:${site.email}`}>get in touch</a>.</>} zh={<>欢迎就音频、视觉与多模态学习方向的科研合作<a href={`mailto:${site.email}`}>邮件联系我</a>。</>} /></p>
+              <p className="personal-interests"><Localized en="Outside research, I enjoy music and playing the piano." zh="科研之外，我喜欢音乐与钢琴，也曾担任学生话剧团音乐总监和团长。" /></p>
             </div>
           </ContentSection>
 
@@ -53,7 +42,7 @@ export default function Home() {
 
           <ContentSection index="03" title="News" id="news"><News /></ContentSection>
           <ContentSection index="04" title="Education" id="education"><Timeline items={education} /></ContentSection>
-          <ContentSection index="05" title="Research Experience" id="research-experience"><Timeline items={internships} /></ContentSection>
+          <ContentSection index="05" title="Experiences" id="research-experience"><Timeline items={internships} /></ContentSection>
         </div>
       </div>
     </main>

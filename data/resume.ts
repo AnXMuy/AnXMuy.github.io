@@ -5,6 +5,7 @@ export const education = [
     tag: "Incoming",
     detail: "Shanghai Innovation Institute & School of Computer Science, Shanghai Jiao Tong University",
     meta: "Advisor: Xie Chen",
+    focus: "Research: Audio-Visual Intelligence",
   },
   {
     date: "2023.09 - 2027.06 (expected)",
@@ -22,7 +23,14 @@ export const education = [
 
 export const internships = [
   {
-    date: "2025.12 - Present",
+    date: "2026.11 - Present",
+    title: "Huawei Noah’s Ark Lab",
+    detail: "Research Intern",
+    meta: "Mentor: 谢之非",
+    focus: "Speech interaction and full-duplex models",
+  },
+  {
+    date: "2025.12 - 2026.10",
     title: "Shanghai Innovation Institute · Shanghai Jiao Tong University",
     detail: "X-LANCE Lab",
     meta: "Mentor: Xie Chen · Associate Professor · PhD Supervisor",
@@ -30,7 +38,7 @@ export const internships = [
     focus: "Speech recognition, generation, and editing",
   },
   {
-    date: "2024.09 - Present",
+    date: "2024.09 - 2026.08",
     title: "Xi'an Jiaotong University",
     detail: "School of Computer Science",
     meta: "Mentor: Xiangyong Cao · Associate Professor · PhD Supervisor",
