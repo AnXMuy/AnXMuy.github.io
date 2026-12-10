@@ -1,4 +1,5 @@
 export const translations: Record<string, string> = {
+  "Mentor: Dr. Kaiyu Li": "指导者：李开宇博士",
   "Experiences": "科研与实习经历",
   "Huawei Noah’s Ark Lab": "华为诺亚方舟研究院",
   "Research Intern": "研究实习生",
@@ -83,7 +84,7 @@ export const translations: Record<string, string> = {
   "Outstanding Talent Program, Xi'an Jiaotong University": "西安交通大学 · Outstanding Talent Program",
   "Young Gifted Program": "西安交通大学少年班",
   "School of Computer Science": "计算机学院",
-  "Mentor: Xiangyong Cao · Associate Professor · PhD Supervisor": "导师：曹相湧 · 副教授 · 博士生导师",
+  "Advisor: Xiangyong Cao · Associate Professor · PhD Supervisor": "导师：曹相湧 · 副教授 · 博士生导师",
   "Mentor: Xie Chen · Associate Professor · PhD Supervisor": "导师：陈谐 · 副教授 · 博士生导师",
   "Shanghai Innovation Institute · Shanghai Jiao Tong University": "上海创智学院 · 上海交通大学",
   "National Scholarship": "国家奖学金",

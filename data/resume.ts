@@ -27,6 +27,7 @@ export const internships = [
     title: "Huawei Noah’s Ark Lab",
     detail: "Research Intern",
     meta: "Mentor: Zhifei Xie",
+    metaHref: "https://xzf-thu.github.io/",
     focus: "Speech interaction and full-duplex models",
   },
   {
@@ -41,7 +42,9 @@ export const internships = [
     date: "2024.09 - 2026.08",
     title: "Xi'an Jiaotong University",
     detail: "School of Computer Science",
-    meta: "Mentor: Xiangyong Cao · Associate Professor · PhD Supervisor",
+    meta: "Advisor: Xiangyong Cao · Associate Professor · PhD Supervisor",
+    mentor: "Mentor: Dr. Kaiyu Li",
+    mentorHref: "https://likyoo.github.io/",
     focus: "Remote sensing image interpretation and open-vocabulary perception",
   },
 ] as const;

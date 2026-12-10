@@ -1,7 +1,6 @@
 import { T } from "@/components/language-provider";
 import { ZoomableImage as Image } from "@/components/zoomable-image";
 import { ArrowUpRight, FileText, Github, Globe, Layers3 } from "lucide-react";
-import { SeriesReader } from "@/components/series-reader";
 import { GitHubStars } from "@/components/github-stars";
 import type {
   FeaturedPublication,
@@ -114,7 +113,7 @@ function StandardPaper({ paper }: { paper: StandardPublication }) {
 function Series({ series, depth }: { series: PublicationSeries; depth: number }) {
   const paperCount = countPapers(series.items);
   return (
-    <section className="publication-series" data-depth={depth} aria-labelledby={`${series.id}-title`}>
+    <section id={series.id} className="publication-series" data-depth={depth} aria-labelledby={`${series.id}-title`}>
       <header className="series-header">
         <div>
           <p><T>{series.eyebrow}</T></p>
@@ -139,9 +138,7 @@ function PublicationNodeView({ node, depth }: { node: PublicationNode; depth: nu
 export function PublicationTree({ nodes }: { nodes: PublicationNode[] }) {
   return (
     <div className="publication-tree">
-      <SeriesReader pages={nodes.map((node) => ({ id: node.id, title: node.title, count: node.kind === "series" ? countPapers(node.items) : 1 }))}>
-        {nodes.map((node) => <PublicationNodeView node={node} depth={0} key={node.id} />)}
-      </SeriesReader>
+      {nodes.map((node) => <PublicationNodeView node={node} depth={0} key={node.id} />)}
     </div>
   );
 }

@@ -51,7 +51,9 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
           <h2>{zh ? "科研与实习经历" : "Research & Internship Experience"}</h2>
           {internships.map((item) => <div className="cv-entry" key={item.title}>
             <div className="cv-entry-head"><strong>{tr(item.title)}</strong><span>{tr(item.date)}</span></div>
-            <p>{tr(item.detail)} · {tr(item.meta)}</p><p>{tr(item.focus)}</p>
+            <p>{tr(item.detail)} · {"metaHref" in item ? <a href={item.metaHref}>{tr(item.meta)}</a> : tr(item.meta)}</p>
+            {"mentor" in item && <p><a href={item.mentorHref}>{tr(item.mentor)}</a></p>}
+            <p>{tr(item.focus)}</p>
             <p className="cv-research-detail">{item.detail === "X-LANCE Lab"
               ? (zh ? "AgenticASR 共同第一作者，研究保留最终意图的语音识别及评测；参与交互式语音识别、AuK 音频生成与编辑研究。" : "Co-first author of AgenticASR, studying intent-preserving speech recognition and evaluation; contributed to interactive ASR and AuK audio generation and editing.")
               : item.detail === "School of Computer Science" ? (zh ? "DescribeEarth 共同第一作者，研究遥感图像细粒度描述；参与开放词汇感知、遥感分割与评测基准研究。" : "Co-first author of DescribeEarth on fine-grained remote-sensing image captioning; contributed to open-vocabulary perception, segmentation, and benchmarks.") : null}</p>

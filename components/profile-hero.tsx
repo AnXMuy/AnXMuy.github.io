@@ -7,7 +7,7 @@ export function ProfileHero() {
   return (
     <aside className="academic-profile" aria-labelledby="profile-name">
       <div className="academic-portrait">
-        <Image src={site.avatar} alt="Portrait of Zixuan Jiang / 蒋梓轩" width={1024} height={1280} priority sizes="(max-width: 400px) 90px, (max-width: 700px) 110px, 180px" />
+        <Image src={site.avatar} alt="Portrait of Zixuan Jiang / 蒋梓轩" width={1024} height={1280} priority sizes="(max-width: 400px) 90px, (max-width: 700px) 110px, 168px" />
       </div>
       <div className="academic-identity">
         <h1 id="profile-name">Zixuan Jiang <span lang="zh-CN">蒋梓轩</span></h1>
