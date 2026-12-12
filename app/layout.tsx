@@ -58,8 +58,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body id="top" className={`${chinese.variable} ${body.variable} ${mono.variable} ${editorial.variable} ${editorialChinese.variable}`}>
+    <html lang="en" className={`${chinese.variable} ${body.variable} ${mono.variable} ${editorial.variable} ${editorialChinese.variable}`}>
+      <body id="top">
         <LanguageProvider>
           <ExperienceProvider>
             <a className="skip-link" href="#main-content">Skip to content / 跳至正文</a>
