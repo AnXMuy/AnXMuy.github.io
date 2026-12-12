@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { IBM_Plex_Mono, Instrument_Serif, Noto_Sans_SC, Noto_Serif_SC } from "next/font/google";
+import { IBM_Plex_Mono, Noto_Sans_SC } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { LanguageProvider } from "@/components/language-provider";
 import { FooterVisual } from "@/components/footer-visual";
@@ -14,8 +14,20 @@ import "./editorial.css";
 const chinese = Noto_Sans_SC({ weight: ["400", "500", "600"], preload: false, variable: "--font-cjk", display: "swap" });
 const body = localFont({ src: "./fonts/SourceSans3-Variable.ttf", weight: "200 900", variable: "--font-body", display: "swap" });
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
-const editorial = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-editorial-en", display: "swap" });
-const editorialChinese = Noto_Serif_SC({ weight: ["400", "500", "600"], preload: false, variable: "--font-editorial-cjk", display: "swap" });
+const editorial = localFont({
+  src: [
+    { path: "./fonts/InstrumentSerif-Regular.ttf", weight: "400", style: "normal" },
+    { path: "./fonts/InstrumentSerif-Italic.ttf", weight: "400", style: "italic" },
+  ],
+  variable: "--font-editorial-en",
+  display: "swap",
+});
+const editorialChinese = localFont({
+  src: "./fonts/NotoSerifSC-Homepage.ttf",
+  weight: "400",
+  variable: "--font-editorial-cjk",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://andrewjiang.top"),
