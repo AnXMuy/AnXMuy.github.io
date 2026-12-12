@@ -33,11 +33,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/images/siam-icon-32.png", sizes: "32x32", type: "image/png" },
-      { url: "/images/siam-icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/images/personal-icon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/images/personal-icon-192.png", sizes: "192x192", type: "image/png" },
     ],
-    shortcut: "/images/siam-icon-32.png",
-    apple: "/images/siam-icon-180.png",
+    shortcut: "/images/personal-icon-32.png",
+    apple: "/images/personal-icon-180.png",
   },
   manifest: "/images/site.webmanifest",
 };

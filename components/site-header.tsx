@@ -12,7 +12,7 @@ export function SiteHeader() {
       <div className="header-inner">
         <Link className="brand-link" href="/" aria-label="Zixuan Jiang, back to About Me">
           <span className="brand-mark" aria-hidden="true">
-            <Image src="/images/siam-logo.webp" alt="" width={42} height={42} priority />
+            <Image src="/images/personal-logo.webp" alt="" width={48} height={48} priority />
           </span>
           <span className="brand-name">Zixuan Jiang</span>
         </Link>
