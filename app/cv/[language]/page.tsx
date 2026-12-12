@@ -33,7 +33,7 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
           <p className="cv-focus">Audio, Visual, Multimodal Intelligence</p>
           <div className="cv-contact">
             <a href={`mailto:${site.email}`}>Gmail</a>
-            <a href="https://anxmuy.github.io/">Homepage</a>
+            <a href="https://andrewjiang.top/">Homepage</a>
             <a href={site.links.github}>GitHub</a>
             <a href={site.links.orcid}>ORCID</a>
           </div>

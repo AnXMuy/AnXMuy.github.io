@@ -26,12 +26,12 @@ export const metadata: Metadata = {
   title: "AgenticASR",
   description:
     "AgenticASR refines English and Chinese speech recognition into clean, intent-preserving text with an ASR-agnostic Refiner.",
-  alternates: { canonical: "https://anxmuy.github.io/blog/agenticasr/" },
+  alternates: { canonical: "https://andrewjiang.top/blog/agenticasr/" },
   openGraph: {
     title: "AgenticASR: Refining Speech Recognition in Real-World Scenarios",
     description:
       "An ASR–Refiner system for bilingual, online speech-to-clean-text recognition.",
-    url: "https://anxmuy.github.io/blog/agenticasr/",
+    url: "https://andrewjiang.top/blog/agenticasr/",
     images: [{ url: "/agenticasr/teaser.png", width: 1396, height: 420 }],
     type: "article",
   },
@@ -91,7 +91,7 @@ export default function AgenticASRPage() {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
     name: "AgenticASR: Refining Speech Recognition in Real-World Scenarios via an Agentic Approach",
-    url: "https://anxmuy.github.io/blog/agenticasr/",
+    url: "https://andrewjiang.top/blog/agenticasr/",
     sameAs: "https://arxiv.org/abs/2607.28175",
     author: [
       "Zixuan Jiang",
@@ -103,7 +103,7 @@ export default function AgenticASRPage() {
     ].map((name) => ({ "@type": "Person", name })),
     datePublished: "2026-07-30",
     abstract,
-    image: "https://anxmuy.github.io/agenticasr/teaser.png",
+    image: "https://andrewjiang.top/agenticasr/teaser.png",
   };
 
   return (

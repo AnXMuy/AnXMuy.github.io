@@ -16,7 +16,7 @@ const body = localFont({ src: "./fonts/SourceSans3-Variable.ttf", weight: "200 9
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://anxmuy.github.io"),
+  metadataBase: new URL("https://andrewjiang.top"),
   title: {
     default: "Zixuan Jiang | Academic Homepage",
     template: "%s | Zixuan Jiang",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Zixuan Jiang | Academic Homepage",
     description: site.description,
-    url: "https://anxmuy.github.io",
+    url: "https://andrewjiang.top",
     siteName: "Zixuan Jiang",
     images: [{ url: "/images/prof_pic.png", width: 1024, height: 1280 }],
     type: "website",
