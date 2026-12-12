@@ -1,10 +1,11 @@
 .academic-cv { background: #edf0f4; color: #202936; padding: 2.5rem 1rem 4rem; font-family: "Times New Roman", "Songti SC", "SimSun", serif; }
+.academic-cv h1, .academic-cv h2, .academic-cv h3 { font-family: var(--display-font); }
 .cv-toolbar { position: fixed; right: max(1rem, calc((100vw - 210mm) / 2 - 8.5rem)); top: 45vh; z-index: 30; font: 600 .85rem/1.4 Arial, sans-serif; }
 .cv-toolbar button { background: #243c5a; color: white; border: 0; border-radius: 4px; padding: .7rem 1.1rem; cursor: pointer; font-weight: 600; }
 .cv-toolbar button:focus-visible { outline: 3px solid #708eaf; outline-offset: 3px; }
 .cv-paper { max-width: 210mm; margin: auto; padding: 18mm 19mm; background: white; box-shadow: 0 10px 40px #172c4818; font-size: 10pt; line-height: 1.48; }
 .cv-heading { border-bottom: 2px solid #243c5a; padding-bottom: .9rem; position: relative; min-height: 30mm; padding-right: 28mm; }
-.cv-heading h1 { color: #172c48; font: 600 27pt/1.16 "Times New Roman", "Songti SC", "SimSun", serif; margin: 0; letter-spacing: -.025em; }
+.cv-heading h1 { color: #172c48; font: 600 27pt/1.16 var(--display-font); margin: 0; letter-spacing: -.025em; }
 .cv-heading h1 span { font-size: 13pt; font-weight: 400; letter-spacing: 0; color: #536174; }
 .cv-portrait { position: absolute; right: 0; top: 0; width: 22mm; height: 27.5mm; object-fit: cover; }
 .cv-focus { margin: .55rem 0 .45rem; color: #344c68; font-weight: 500; }
