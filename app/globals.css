@@ -137,7 +137,7 @@ h1, h2, h3 { font-family: var(--reading-font); font-weight: 600; text-wrap: pret
 .page-intro h1 { margin: 0 0 20px; font-size: clamp(42px, 4.6vw, 60px); letter-spacing: -.04em; line-height: 1.13; text-wrap: balance; margin-bottom: 18px; }
 .page-intro > span { display: block; max-width: 930px; font-size: 19px; color: var(--text-soft); line-height: 1.7; }
 html[lang="zh-CN"] .page-intro h1, html[lang="zh-CN"] .section-heading h2, html[lang="zh-CN"] .series-header h2 {
-  font-family: var(--reading-font);
+  font-family: var(--font-editorial-cjk), "Songti SC", serif;
   font-weight: 600;
   letter-spacing: -.025em;
 }
@@ -197,7 +197,7 @@ a.venue-chip:hover { background: #d9ebf5; }
 .footer-content { position: relative; z-index: 1; }
 .footer-scene { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: 350px; border-top: 1px solid var(--line); }
 .footer-kicker { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
-.footer-statement { margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.55; letter-spacing: -.035em; font-weight: 500; font-family: var(--reading-font); }
+.footer-statement { margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.55; letter-spacing: -.035em; font-weight: 500; font-family: var(--display-font); }
 .footer-art { position: relative; height: 350px; overflow: hidden; }
 .footer-image { position: absolute; inset: -60px -70px -20px; background: url("/images/siam-background.webp") center 75% / auto 540px no-repeat; mask-image: radial-gradient(ellipse 43% 38% at 50% 55%, #000 25%, rgba(0, 0, 0, .7) 56%, transparent 100%); opacity: .78; }
 .footer-current { position: absolute; width: 100%; height: 180px; inset: auto 0 30px; pointer-events: none; opacity: .45; }

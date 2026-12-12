@@ -12,7 +12,7 @@
   --site-width: 1080px;
   --header-height: 68px;
   --gutter: 32px;
-  --display-font: var(--font-body), var(--font-cjk), "PingFang SC", sans-serif;
+  --display-font: var(--font-editorial-en), var(--font-editorial-cjk), "Songti SC", Georgia, serif;
   --reading-font: var(--font-body), var(--font-cjk), "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-editorial: var(--display-font);
 }
