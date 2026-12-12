@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Honors & Awards" };
 
 export default function HonorsPage() {
   return (
-    <main className="subpage-main">
+    <main className="subpage-main record-page honors-page">
       <div className="content-container">
         <PageIntro eyebrow="Recognition" title="Honors & Awards" description="Scholarships and university honors from my undergraduate years." />
         <div className="subpage-sections">

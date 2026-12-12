@@ -7,7 +7,7 @@ export const site = {
   backupEmail: "andrewjiang@stu.xjtu.edu.cn",
   location: "Xi'an, China",
   institution: "Xi'an Jiaotong University",
-  avatar: "/images/prof_pic.png",
+  avatar: "/images/prof_pic.jpg",
   cv: "/cv/en/",
   cvChinese: "/cv/zh/",
   links: {

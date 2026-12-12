@@ -302,3 +302,74 @@ html[lang="zh-CN"] .about-copy, html[lang="zh-CN"] .document-copy p { line-heigh
   .academic-portrait { transform: none; box-shadow: none; }
   .academic-portrait::before, .academic-portrait::after { display: none; }
 }
+
+
+/* A quieter portrait treatment and a more expressive record-page type system. */
+.academic-portrait {
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+.academic-portrait::before,
+.academic-portrait::after { content: none; }
+.academic-portrait img { border-radius: 2px; }
+.record-page .page-intro h1,
+.record-page .section-heading h2,
+.record-page .timeline strong {
+  font-family: var(--font-editorial-en), var(--font-editorial-cjk), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -.025em;
+}
+.record-page .page-intro h1 { font-size: clamp(48px, 7vw, 76px); line-height: .98; }
+.record-page .section-heading h2 { font-size: 29px; }
+.record-page .timeline { border-top: 1px solid var(--line); }
+.record-page .timeline li {
+  grid-template-columns: 125px minmax(0, 1fr);
+  gap: 28px;
+  padding: 22px 0 24px;
+  border-bottom: 1px solid var(--line);
+}
+.record-page .timeline time {
+  padding-top: 7px;
+  font-family: var(--font-mono), var(--font-cjk), monospace;
+  font-size: 11px;
+  letter-spacing: .055em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.record-page .timeline strong {
+  display: block;
+  color: var(--text);
+  font-size: 23px;
+  line-height: 1.32;
+}
+.record-page .timeline-tag {
+  margin-left: 10px;
+  padding: 2px 7px;
+  border-color: var(--line);
+  border-radius: 2px;
+  font-family: var(--reading-font);
+  font-size: 11px;
+  letter-spacing: 0;
+}
+.record-page .timeline p { margin-top: 8px; font-size: 15px; line-height: 1.72; }
+.record-page .timeline-meta { margin-top: 8px; font-size: 12px; letter-spacing: .015em; }
+.record-page .timeline .timeline-focus { color: var(--text-soft); }
+html[lang="zh-CN"] .record-page .page-intro h1,
+html[lang="zh-CN"] .record-page .section-heading h2,
+html[lang="zh-CN"] .record-page .timeline strong {
+  font-family: var(--font-editorial-cjk), "Songti SC", serif;
+  letter-spacing: .015em;
+}
+@media (max-width: 700px) {
+  .record-page .timeline li { grid-template-columns: 1fr; gap: 5px; padding: 17px 0 19px; }
+  .record-page .timeline time { padding-top: 0; text-align: left; }
+  .record-page .timeline strong { font-size: 21px; }
+  .record-page .page-intro h1 { font-size: clamp(43px, 13vw, 60px); }
+}
+@media print {
+  .academic-portrait { padding: 0; box-shadow: none; }
+}

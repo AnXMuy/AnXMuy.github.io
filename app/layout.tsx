@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { IBM_Plex_Mono, Noto_Sans_SC } from "next/font/google";
+import { IBM_Plex_Mono, Instrument_Serif, Noto_Sans_SC, Noto_Serif_SC } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { LanguageProvider } from "@/components/language-provider";
 import { FooterVisual } from "@/components/footer-visual";
@@ -14,6 +14,8 @@ import "./editorial.css";
 const chinese = Noto_Sans_SC({ weight: ["400", "500", "600"], preload: false, variable: "--font-cjk", display: "swap" });
 const body = localFont({ src: "./fonts/SourceSans3-Variable.ttf", weight: "200 900", variable: "--font-body", display: "swap" });
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono" });
+const editorial = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-editorial-en", display: "swap" });
+const editorialChinese = Noto_Serif_SC({ weight: ["400", "500", "600"], preload: false, variable: "--font-editorial-cjk", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://andrewjiang.top"),
@@ -28,7 +30,7 @@ export const metadata: Metadata = {
     description: site.description,
     url: "https://andrewjiang.top",
     siteName: "Zixuan Jiang",
-    images: [{ url: "/images/prof_pic.png", width: 1024, height: 1280 }],
+    images: [{ url: "/images/prof_pic.jpg", width: 1639, height: 2048 }],
     type: "website",
   },
   icons: {
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body id="top" className={`${chinese.variable} ${body.variable} ${mono.variable}`}>
+      <body id="top" className={`${chinese.variable} ${body.variable} ${mono.variable} ${editorial.variable} ${editorialChinese.variable}`}>
         <LanguageProvider>
           <ExperienceProvider>
             <a className="skip-link" href="#main-content">Skip to content / 跳至正文</a>
