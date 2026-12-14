@@ -7,7 +7,7 @@
 .cv-heading { border-bottom: 2px solid #243c5a; padding-bottom: .9rem; position: relative; min-height: 30mm; padding-right: 28mm; }
 .cv-heading h1 { color: #172c48; font: 600 27pt/1.16 var(--display-font); margin: 0; letter-spacing: -.025em; }
 .cv-heading h1 span { font-size: 27pt; font-weight: 400; letter-spacing: 0; color: #536174; }
-.cv-portrait { position: absolute; right: 0; top: 0; width: 22mm; height: 27.5mm; object-fit: cover; }
+.cv-portrait { position: absolute; right: 0; top: 0; width: 22mm; height: 27.5mm; object-fit: cover; object-position: center 24%; }
 .cv-focus { margin: .55rem 0 .45rem; color: #344c68; font-weight: 500; }
 .cv-contact { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; font-size: 9pt; }
 .cv-contact a, .cv-paper-title { color: #234c78; text-decoration: underline; text-decoration-color: #a3b4c9; text-underline-offset: 2px; }

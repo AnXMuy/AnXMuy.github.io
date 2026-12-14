@@ -53,6 +53,15 @@ html[lang="zh-CN"] h1, html[lang="zh-CN"] h2, html[lang="zh-CN"] h3 { letter-spa
 .contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 17px; border-top: 1px solid var(--line); padding-top: 13px; font-size: 14px; }
 .contact-links > a, .contact-location, .email-trigger { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; }
 .contact-links svg { width: 15px; height: 15px; color: var(--accent); }
+.academic-stats { display: inline-flex; align-items: stretch; margin-left: auto; border-left: 1px solid var(--line); padding-left: 13px; gap: 13px; }
+.academic-stat { display: inline-flex; align-items: center; gap: 7px; color: var(--text-soft); }
+.academic-stat:hover { text-decoration: none; color: var(--accent); }
+.academic-stat-icon { display: grid; place-items: center; width: 25px; height: 25px; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); }
+.academic-stat-icon svg { width: 13px; height: 13px; }
+.academic-stat > span:last-child { display: grid; line-height: 1.1; gap: 3px; }
+.academic-stat strong { font: 600 16px/1 var(--font-mono), monospace; color: var(--text); }
+.academic-stat small { display: inline-flex; align-items: center; gap: 3px; color: var(--muted); font-size: 10px; line-height: 1; }
+.academic-stat small svg { width: 10px; height: 10px; }
 .contact-location { color: var(--text-soft); }
 .email-contact { position: relative; display: inline-flex; }
 .email-trigger { padding: 0; border: 0; background: none; color: var(--accent); font-size: inherit; }
@@ -73,7 +82,7 @@ html[lang="zh-CN"] h1, html[lang="zh-CN"] h2, html[lang="zh-CN"] h3 { letter-spa
 .content-section > section { border: 0; padding: 0 0 34px; scroll-margin-top: calc(var(--header-height) + 20px); }
 .section-heading { margin-bottom: 13px; gap: 0; border-bottom: 1px solid var(--line); padding-bottom: 7px; }
 .section-heading h2, html[lang="zh-CN"] .section-heading h2 { font-size: 24px; font-weight: 600; letter-spacing: -.015em; }
-.about-copy { max-width: 80ch; padding: 0; font-size: 17px; line-height: 1.75; color: var(--text); }
+.about-copy { max-width: none; padding: 0; font-size: 17px; line-height: 1.75; color: var(--text); }
 .about-copy p + p { margin-top: 14px; }
 .about-copy a { color: var(--accent); text-decoration: none; }
 .about-copy a:hover { text-decoration: underline; }
@@ -190,6 +199,7 @@ html[lang="zh-CN"] .about-copy, html[lang="zh-CN"] .document-copy p { line-heigh
   .profile-incoming { margin-bottom: 12px; }
   .academic-profile > .contact-links { grid-column: 1 / -1; grid-row: 2; margin-top: 0; }
   .contact-links { gap: 4px 20px; }
+  .academic-stats { width: 100%; margin: 7px 0 0; border-left: 0; border-top: 1px solid var(--line); padding: 9px 0 0; }
   .about-copy { font-size: 16px; }
   .section-heading h2, html[lang="zh-CN"] .section-heading h2 { font-size: 23px; }
   .document-overview { padding: 24px 22px; }

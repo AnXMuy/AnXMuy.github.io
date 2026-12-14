@@ -5,6 +5,7 @@ import { GraduationCap, Mail, MapPin, Network, NotebookPen } from "lucide-react"
 import { site } from "@/data/site";
 import { Localized, T, useLanguage } from "@/components/language-provider";
 import { CopyEmail } from "@/components/copy-email";
+import { AcademicStats } from "@/components/academic-stats";
 
 export function ContactLinks() {
   const { language } = useLanguage();
@@ -72,6 +73,7 @@ export function ContactLinks() {
       <a href={site.links.scholar} target="_blank" rel="noreferrer"><GraduationCap aria-hidden="true" />Scholar</a>
       <a href={site.links.orcid} target="_blank" rel="noreferrer"><Network aria-hidden="true" />ORCID</a>
       <a href={site.links.xiaohongshu} target="_blank" rel="noreferrer"><NotebookPen aria-hidden="true" /><T>RedNote</T></a>
+      <AcademicStats />
     </nav>
   );
 }

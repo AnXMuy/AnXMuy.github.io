@@ -1,0 +1,33 @@
+name: Update academic statistics
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Refresh public profile statistics
+        run: node scripts/update-academic-stats.mjs
+      - name: Commit updated statistics
+        run: |
+          if git diff --quiet -- data/academic-stats.json; then
+            echo "Statistics are unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/academic-stats.json
+          git commit -m "Update academic profile statistics"
+          git push

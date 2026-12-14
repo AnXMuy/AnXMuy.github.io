@@ -28,7 +28,7 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
       </div>
       <article className="cv-paper">
         <header className="cv-heading">
-          <Image className="cv-portrait" src={site.avatar} alt={zh ? "蒋梓轩" : site.name} width={1024} height={1280} priority />
+          <Image className="cv-portrait" src={site.avatar} alt={zh ? "蒋梓轩" : site.name} width={2400} height={3200} priority />
           <h1>{zh ? "蒋梓轩" : site.name} <span>{zh ? "Zixuan Jiang (Andrew)" : `(${site.preferredName})`}</span></h1>
           <p className="cv-focus">Audio, Visual, Multimodal Intelligence</p>
           <div className="cv-contact">

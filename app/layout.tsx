@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     description: site.description,
     url: "https://andrewjiang.top",
     siteName: "Zixuan Jiang",
-    images: [{ url: "/images/prof_pic.jpg", width: 1639, height: 2048 }],
+    images: [{ url: "/images/prof_pic.jpg", width: 2400, height: 3200 }],
     type: "website",
   },
   icons: {
