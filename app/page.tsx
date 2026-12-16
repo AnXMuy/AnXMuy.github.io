@@ -20,15 +20,15 @@ export default function Home() {
                 zh={<>我是<strong>蒋梓轩（Zixuan Jiang / Andrew）</strong>，西安交通大学人工智能专业本科生。我的研究兴趣是<strong>音频、视觉与多模态智能</strong>，目前主要关注语音交互与全双工模型。</>}
               /></p>
               <p><Localized
-                en={<>I am currently a research intern at <strong>Huawei Noah’s Ark Lab</strong>, mentored by <a href="https://xzf-thu.github.io/">Zhifei Xie</a>. In <strong>2027</strong>, I will begin a PhD in Computer Science at <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a> and <a href="https://cs.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, advised by <a href="https://chenxie95.github.io/">Xie Chen</a>.</>}
-                zh={<>目前，我在<strong>华为诺亚研究院</strong>实习，指导者为<a href="https://xzf-thu.github.io/">谢之非</a>。我将在 <strong>2027 年</strong>正式进入<a href="https://www.sii.edu.cn/">上海创智学院</a>与<a href="https://cs.sjtu.edu.cn/">上海交通大学</a>攻读计算机科学博士学位，导师为<a href="https://chenxie95.github.io/">陈谐老师</a>。</>}
+                en={<>In <strong>2027</strong>, I will begin a PhD in Computer Science at <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a> and <a href="https://cs.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, advised by <a href="https://chenxie95.github.io/">Xie Chen</a>.</>}
+                zh={<>我将在 <strong>2027 年</strong>正式进入<a href="https://www.sii.edu.cn/">上海创智学院</a>与<a href="https://cs.sjtu.edu.cn/">上海交通大学</a>攻读计算机科学博士学位，导师为<a href="https://chenxie95.github.io/">陈谐老师</a>。</>}
               /></p>
               <p><Localized
                 en={<>During my undergraduate studies, I also conducted research on remote sensing image interpretation at XJTU&apos;s School of Computer Science with <strong>Xiangyong Cao</strong> and <a href="https://likyoo.github.io/">Dr. Kaiyu Li</a>. I entered XJTU through the Young Gifted Program in 2021 and joined its Artificial Intelligence Experimental Class in 2023.</>}
                 zh={<>本科阶段，我也在西安交通大学计算机学院跟随<strong>曹相湧老师</strong>和<a href="https://likyoo.github.io/">李开宇博士</a>进行遥感图像解译相关研究。我于 2021 年进入西安交大少年班，2023 年进入人工智能试验班。</>}
               /></p>
               <p className="collaboration-note"><Localized en={<>For research collaborations in audio, vision, or multimodal learning, please <a href={`mailto:${site.email}`}>get in touch</a>.</>} zh={<>欢迎就音频、视觉与多模态学习方向的科研合作<a href={`mailto:${site.email}`}>邮件联系我</a>。</>} /></p>
-              <p className="personal-interests"><Localized en="Outside research, I enjoy music and playing the piano. I served as Music Director and Head of the Qian Xuesen Honors College Student Union Scientist Spirit Drama Troupe." zh="科研之外，我喜欢音乐与钢琴，也曾担任钱学森书院学生会科学家精神话剧团音乐总监和团长。" /></p>
+              <p className="personal-interests"><Localized en="Outside of research, I have loved music and playing the piano since I began lessons at age five. I also served as Music Director and Head of the Qian Xuesen Honors College Student Union Scientist Spirit Drama Troupe." zh="科研之外，我自五岁开始学琴，至今仍热爱音乐与钢琴；曾担任钱学森书院学生会科学家精神话剧团音乐总监和团长。" /></p>
             </div>
           </ContentSection>
 

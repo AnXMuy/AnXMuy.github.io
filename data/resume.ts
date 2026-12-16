@@ -23,14 +23,6 @@ export const education = [
 
 export const internships = [
   {
-    date: "2026.11 - Present",
-    title: "Huawei Noah’s Ark Lab",
-    detail: "Research Intern",
-    meta: "Mentor: Zhifei Xie",
-    metaHref: "https://xzf-thu.github.io/",
-    focus: "Speech interaction and full-duplex models",
-  },
-  {
     date: "2025.12 - 2026.10",
     title: "Shanghai Innovation Institute · Shanghai Jiao Tong University",
     detail: "X-LANCE Lab",
