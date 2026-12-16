@@ -28,7 +28,7 @@ export default function Home() {
                 zh={<>本科阶段，我也在西安交通大学计算机学院跟随<strong>曹相湧老师</strong>和<a href="https://likyoo.github.io/">李开宇博士</a>进行遥感图像解译相关研究。我于 2021 年进入西安交大少年班，2023 年进入人工智能试验班。</>}
               /></p>
               <p className="collaboration-note"><Localized en={<>For research collaborations in audio, vision, or multimodal learning, please <a href={`mailto:${site.email}`}>get in touch</a>.</>} zh={<>欢迎就音频、视觉与多模态学习方向的科研合作<a href={`mailto:${site.email}`}>邮件联系我</a>。</>} /></p>
-              <p className="personal-interests"><Localized en="Outside of research, I have loved music and playing the piano since I began lessons at age five. I also served as Music Director and Head of the Qian Xuesen Honors College Student Union Scientist Spirit Drama Troupe." zh="科研之外，我自五岁开始学琴，至今仍热爱音乐与钢琴；曾担任钱学森书院学生会科学家精神话剧团音乐总监和团长。" /></p>
+              <p className="personal-interests"><Localized en="Outside of research, I enjoy music and have been playing the piano since I was five. I also served as Music Director and Head of the Qian Xuesen Honors College Student Union Scientist Spirit Drama Troupe." zh="科研之外，我五岁开始学习钢琴，平时也喜欢音乐；曾担任钱学森书院学生会科学家精神话剧团音乐总监和团长。" /></p>
             </div>
           </ContentSection>
 
