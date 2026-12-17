@@ -259,9 +259,8 @@ export const publications: PublicationNode[] = [
       {
         kind: "standard",
         id: "mmae",
-        venue: "arXiv",
-        year: "2026",
-        submission: "ICLR 2027",
+        venue: "ICLR",
+        year: "2027",
         title: "MMAE: A Massive Multitask Audio Editing Benchmark",
         href: "https://arxiv.org/abs/2606.07229",
         authors:

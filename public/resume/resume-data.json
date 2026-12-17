@@ -338,8 +338,8 @@
     {
       "kind": "standard",
       "id": "mmae",
-      "venue": "arXiv",
-      "year": "2026",
+      "venue": "ICLR",
+      "year": "2027",
       "title": "MMAE: A Massive Multitask Audio Editing Benchmark",
       "href": "https://arxiv.org/abs/2606.07229",
       "authors": "Ziyang Ma, Ruiqi Yan, Ruiyang Xu, Jie Fang, ..., Yanru Huo, Zixuan Jiang, Xiquan Li, Yalin Li, ..., Xie Chen",

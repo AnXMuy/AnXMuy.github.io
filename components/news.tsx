@@ -6,6 +6,20 @@ export function News() {
   return (
     <div className="profile-news-list">
       <article className="profile-news-item">
+        <time dateTime="2026-12-17">2026.12.17</time>
+        <Localized
+          en={<p><strong>MMAE</strong> has been accepted to <strong>ICLR 2027</strong>.</p>}
+          zh={<p><strong>MMAE</strong> 被 <strong>ICLR 2027</strong> 接收。</p>}
+        />
+      </article>
+      <article className="profile-news-item">
+        <time dateTime="2026-12-15">2026.12.15</time>
+        <Localized
+          en={<p>My Google Scholar citations have reached <strong>100</strong>.</p>}
+          zh={<p>我的 Google Scholar 引用数达到 <strong>100</strong>。</p>}
+        />
+      </article>
+      <article className="profile-news-item">
         <time dateTime="2026-12-01">2026.12.01</time>
         <Localized
           en={<p><strong>OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation</strong> has been accepted to <strong>AAAI 2027</strong>.</p>}

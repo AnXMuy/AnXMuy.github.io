@@ -210,8 +210,8 @@
     },
     {
       "id": "claim-publication-mmae",
-      "source_fact": "MMAE: A Massive Multitask Audio Editing Benchmark; arXiv 2026; authors: Ziyang Ma, Ruiqi Yan, Ruiyang Xu, Jie Fang, ..., Yanru Huo, Zixuan Jiang, Xiquan Li, Yalin Li, ..., Xie Chen",
-      "candidate_wording": "MMAE: A Massive Multitask Audio Editing Benchmark (arXiv 2026)",
+      "source_fact": "MMAE: A Massive Multitask Audio Editing Benchmark; ICLR 2027; authors: Ziyang Ma, Ruiqi Yan, Ruiyang Xu, Jie Fang, ..., Yanru Huo, Zixuan Jiang, Xiquan Li, Yalin Li, ..., Xie Chen",
+      "candidate_wording": "MMAE: A Massive Multitask Audio Editing Benchmark (ICLR 2027)",
       "sources": [
         {
           "type": "homepage",
