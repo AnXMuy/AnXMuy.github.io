@@ -1,5 +1,13 @@
 {
   "citations": 100,
   "githubStars": 77,
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29",
+  "githubStarsByRepository": {
+    "earth-insights/DescribeEarth": 31,
+    "earth-insights/Advanced-Earth-Observation": 40,
+    "AnXMuy/AgenticASR": 66,
+    "InteractiveASR/AgenticASR": 19,
+    "Tencent-Hunyuan/AuK": 1660,
+    "ddlBoJack/MMAE": 114
+  }
 }

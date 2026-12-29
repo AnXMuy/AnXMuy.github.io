@@ -8,18 +8,28 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: academic-stats
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 24
       - name: Refresh public profile statistics
         run: node scripts/update-academic-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GOOGLE_SCHOLAR_ID: ${{ vars.GOOGLE_SCHOLAR_ID || 'q38x_T8AAAAJ' }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
       - name: Commit updated statistics
         run: |
           if git diff --quiet -- data/academic-stats.json; then
@@ -30,4 +40,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/academic-stats.json
           git commit -m "Update academic profile statistics"
-          git push
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((attempt * 5))
+          done
+          echo "Could not push statistics after three attempts."
+          exit 1
