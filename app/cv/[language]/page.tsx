@@ -76,7 +76,7 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
           <ol className="cv-publications">{papers.map((paper) => <li key={paper.id}>
             <a className="cv-paper-title" href={paper.href}>{paper.title}</a>
             <p>{paper.authors.split("Zixuan Jiang").map((part, index) => <span key={index}>{index > 0 && <strong>Zixuan Jiang</strong>}{part}</span>)}</p>
-            <p><strong>{paper.venue}</strong> · {paper.year}{"venueNote" in paper && paper.venueNote ? ` · ${paper.venueNote}` : ""}{paper.submission ? ` · ${zh ? "投稿至" : "Submitted to"} ${paper.submission}` : ""}</p>
+            <p><strong>{paper.venue}</strong> · {paper.year}{"venueNote" in paper && paper.venueNote ? ` · ${paper.venueNote}` : ""}{"presentationType" in paper && paper.presentationType === "oral" ? ` · ${zh ? "口头报告" : "Oral presentation"}` : ""}{paper.submission ? ` · ${zh ? "投稿至" : "Submitted to"} ${paper.submission}` : ""}</p>
           </li>)}</ol>
         </section>
         <section className="cv-section">

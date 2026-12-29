@@ -6,6 +6,13 @@ export function News() {
   return (
     <div className="profile-news-list">
       <article className="profile-news-item">
+        <time dateTime="2026-12-29">2026.12.29</time>
+        <Localized
+          en={<p><strong>OVEarth-Bench</strong> has been selected for an <strong>oral presentation</strong> at <strong>AAAI 2027</strong>.</p>}
+          zh={<p><strong>OVEarth-Bench</strong> 入选 <strong>AAAI 2027 Oral（口头报告）</strong>。</p>}
+        />
+      </article>
+      <article className="profile-news-item">
         <time dateTime="2026-12-17">2026.12.17</time>
         <Localized
           en={<p><strong>MMAE</strong> has been accepted to <strong>ICLR 2027</strong>.</p>}

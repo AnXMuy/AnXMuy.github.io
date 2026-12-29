@@ -96,6 +96,7 @@ function StandardPaper({ paper }: { paper: StandardPublication }) {
       <div className="standard-venue">
         <span>{paper.venue}</span>
         <time>{paper.year}</time>
+        {paper.presentationType === "oral" ? <span className="presentation-badge"><T zh="口头报告">Oral</T></span> : null}
       </div>
       <div className="standard-copy">
         <h3><a href={paper.href} target="_blank" rel="noreferrer">{paper.title}</a></h3>

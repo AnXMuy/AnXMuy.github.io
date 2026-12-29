@@ -29,6 +29,7 @@ export type StandardPublication = {
   venue: string;
   year: string;
   submission?: string;
+  presentationType?: "oral";
   title: string;
   href: string;
   authors: string;
@@ -103,6 +104,7 @@ export const publications: PublicationNode[] = [
         id: "ovearth-bench",
         venue: "AAAI",
         year: "2027",
+        presentationType: "oral",
         title: "OVEarth-Bench: Evaluating Category Breadth and Query Diversity for Open-Vocabulary Earth Observation",
         href: "https://arxiv.org/abs/2607.27278",
         authors: "Kaiyu Li, Zepeng Xin, Zixuan Jiang, Jing Fu, Lanxuan Xue, Lingyu Zhang, Xiangyong Cao",
