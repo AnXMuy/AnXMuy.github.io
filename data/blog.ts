@@ -1,7 +1,10 @@
+import { interax } from "./interax";
+
 export type BlogCategory = "research" | "projects" | "documents" | "notes";
 export type BlogPost = {
   slug: string;
   href: string;
+  hrefZh?: string;
   title: { en: string; zh: string };
   summary: { en: string; zh: string };
   category: BlogCategory;
@@ -14,6 +17,23 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "interax",
+    href: interax.blog,
+    hrefZh: interax.blogZh,
+    external: true,
+    category: "projects",
+    date: "2026-12-30",
+    title: {
+      en: "Interax: An Open-Source Agentic Harness for Real-Time Interaction",
+      zh: "Interax: 面向实时人机交互的开源智能体 Harness",
+    },
+    summary: {
+      en: "How Interax keeps a voice conversation going while an agent works, and how we used it to build Live Lecture.",
+      zh: "智能体执行任务时，如何继续听你说话、回应追问、调整计划？我们用实时讲课系统 Live Lecture 展示 Interax 的工作方式。",
+    },
+    tags: [{ en: "Voice agents", zh: "语音智能体" }, { en: "Live Lecture", zh: "实时讲课" }],
+  },
   {
     slug: "agenticasr",
     href: "/blog/agenticasr/",

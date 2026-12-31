@@ -127,6 +127,8 @@ html[lang="zh-CN"] .page-intro h1 { letter-spacing: 0; line-height: 1.38; }
 .series-header h2, html[lang="zh-CN"] .series-header h2 { font-size: 24px; font-weight: 500; }
 .series-header > div > span { font-size: 15px; }
 .featured-paper { gap: 25px; padding: 25px 0; }
+#interax { scroll-margin-top: 100px; }
+.featured-video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 4px; }
 .featured-visual { background: var(--surface); border-radius: 4px; }
 .featured-copy h3 { font-size: 22px; line-height: 1.45; margin-bottom: 10px; font-weight: 500; }
 .featured-copy h3 a, .standard-copy h3 a { color: var(--accent); }

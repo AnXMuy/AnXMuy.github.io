@@ -1,3 +1,4 @@
+import { interax } from "@/data/interax";
 import { Localized, T } from "@/components/language-provider";
 import { ArrowUpRight } from "lucide-react";
 import { describeEarthVenueNote } from "@/data/publications";
@@ -5,6 +6,13 @@ import { describeEarthVenueNote } from "@/data/publications";
 export function News() {
   return (
     <div className="profile-news-list">
+      <article className="profile-news-item">
+        <time dateTime="2026-12-30">2026.12.30</time>
+        <Localized
+          en={<p>We open-sourced <strong><a href="/publications/#interax">Interax</a></strong>, a framework for agents that can talk while they work. Try <a href={interax.demo} target="_blank" rel="noreferrer">Live Lecture</a> to ask questions mid-lesson.</p>}
+          zh={<p>我们开源了 <strong><a href="/publications/#interax">Interax</a></strong>，让智能体一边和你语音交流，一边完成任务。欢迎体验<a href={interax.demo} target="_blank" rel="noreferrer">实时讲课系统</a>，随时打断提问。</p>}
+        />
+      </article>
       <article className="profile-news-item">
         <time dateTime="2026-12-29">2026.12.29</time>
         <Localized

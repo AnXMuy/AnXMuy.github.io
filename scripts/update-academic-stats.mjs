@@ -5,6 +5,7 @@ const current = JSON.parse(await readFile(output, "utf8"));
 const githubApi = "https://api.github.com";
 const scholarId = process.env.GOOGLE_SCHOLAR_ID || "q38x_T8AAAAJ";
 const trackedRepositories = [
+  "Open-Interaction-Lab/Interax",
   "earth-insights/DescribeEarth",
   "earth-insights/Advanced-Earth-Observation",
   "AnXMuy/AgenticASR",

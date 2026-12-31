@@ -2,6 +2,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { site } from "@/data/site";
 import { education, internships, honors, competitionGroups } from "@/data/resume";
+import { interax } from "@/data/interax";
 import { publications, type PublicationNode } from "@/data/publications";
 import { translations } from "@/data/translations";
 import { PrintButton } from "@/components/print-button";
@@ -61,6 +62,14 @@ export default async function ResumePage({ params }: { params: Promise<{ languag
         </section>
         <section className="cv-section">
           <h2>{zh ? "项目与学生工作" : "Projects & Leadership"}</h2>
+          <div className="cv-entry">
+            <div className="cv-entry-head">
+              <strong><a href={interax.github}>Interax</a> · {zh ? "核心作者（Core Author）" : "Core Author"}</strong>
+              <span>2026.12</span>
+            </div>
+            <p>{zh ? "参与开发开源实时交互智能体框架，支持在任务执行中通过语音打断、追问和调整需求。基于该框架构建了可实时生成交互式课件的讲课系统。" : "Co-developed an open-source framework that lets users interrupt and redirect agents by voice during task execution. Built Live Lecture with the team to generate interactive teaching materials in real time."}</p>
+            <p><a href={zh ? interax.blogZh : interax.blog}>{zh ? "项目博客" : "Project blog"}</a> · <a href={interax.demo}>{zh ? "在线体验" : "Live demo"}</a></p>
+          </div>
           <div className="cv-entry"><div className="cv-entry-head"><strong>MotionPilotX</strong><span>2025.09 – 2026.06</span></div>
             <p>{zh ? "项目负责人。主持开发基于 YOLOv11 的实时目标检测与运动姿态回归系统，部署于 Orange Pi RK3588，用于无人机端侧感知与控制；获西安交通大学腾飞杯创业赛道铜奖。" : "Project leader. Led a YOLOv11-based detection and motion-pose regression system on Orange Pi RK3588 for UAV perception and control; Bronze Prize, XJTU Tengfei Cup entrepreneurship track."}</p>
           </div>

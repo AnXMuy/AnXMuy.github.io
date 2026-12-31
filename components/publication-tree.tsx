@@ -22,7 +22,7 @@ function countPapers(items: PublicationNode[]): number {
   );
 }
 
-function ResourceLinks({ resources }: { resources: { label: string; href: string }[] }) {
+export function ResourceLinks({ resources }: { resources: { label: string; href: string }[] }) {
   return (
     <div className="resource-links">
       {resources.map((resource) => (
@@ -136,9 +136,10 @@ function PublicationNodeView({ node, depth }: { node: PublicationNode; depth: nu
   return <StandardPaper paper={node} />;
 }
 
-export function PublicationTree({ nodes }: { nodes: PublicationNode[] }) {
+export function PublicationTree({ nodes, children }: { nodes: PublicationNode[]; children?: React.ReactNode }) {
   return (
     <div className="publication-tree">
+      {children}
       {nodes.map((node) => <PublicationNodeView node={node} depth={0} key={node.id} />)}
     </div>
   );

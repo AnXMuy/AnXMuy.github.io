@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { InteraxSeries } from "@/components/interax-series";
 import { PageIntro } from "@/components/page-intro";
 import { PublicationTree } from "@/components/publication-tree";
 import { publications } from "@/data/publications";
@@ -22,7 +23,9 @@ export default function PublicationsPage() {
           title="Publications"
           description="Featured work, research series, and the full publication record. * Equal contribution. † Corresponding author."
         />
-        <PublicationTree nodes={orderedPublications} />
+        <PublicationTree nodes={orderedPublications}>
+          <InteraxSeries />
+        </PublicationTree>
       </div>
     </main>
   );

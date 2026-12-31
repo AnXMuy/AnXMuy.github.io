@@ -15,8 +15,10 @@ const categories = [
 ] as const;
 
 function PostLink({ post, children, className }: { post: BlogPost; children: React.ReactNode; className?: string }) {
+  const { language } = useLanguage();
+  const href = language === "zh" && post.hrefZh ? post.hrefZh : post.href;
   return post.external
-    ? <a href={post.href} className={className} target="_blank" rel="noreferrer">{children}</a>
+    ? <a href={href} className={className} target="_blank" rel="noreferrer">{children}</a>
     : <Link href={post.href} className={className}>{children}</Link>;
 }
 
