@@ -37,6 +37,7 @@ export function InteraxSeries() {
             <ul className="paper-highlights">
               <li>{zh ? "智能体边听边做。你可以随时打断、追问或调整需求，实时看到页面和动画的变化。" : "Talk to the agent as it builds interactive pages and animations. Interrupt or change direction as you see the results."}</li>
               <li>{zh ? "在 Live Lecture 中，讲到难点时可以直接说“换个例子”，AI 会边讲边更新课件。" : "In Live Lecture, ask for a different example mid-lesson and watch the slides change as the AI explains it."}</li>
+              <li>{zh ? "我的主要贡献是设计与实现 Interax Work，并负责在线部署与维护。" : "My primary contributions are designing and implementing Interax Work, and maintaining the online deployment."}</li>
             </ul>
           </div>
         </article>
